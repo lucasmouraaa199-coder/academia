@@ -1,7 +1,0 @@
-.env
-.env.*
-!.env.example
-*.secret
-supabase/.temp/
-node_modules/
-.DS_Store
